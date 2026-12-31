@@ -6,6 +6,17 @@ This project focuses on analysing airline operations data to understand flight a
 
 SQL was used for data analysis, and Power BI was used to create an interactive dashboard.
 
+## Power BI Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](images/Excecutive%20Overview.png)
+
+### 2. Airline & Airport Analysis
+![Airline and Airport Analysis](images/Airline%20%26Airport%20Analysis.png)
+
+### 3. Delay & Trend Analysis
+![Delay and Trend Analysis](images/Delay%20%26%20Trend%20Analysis.png)
+
 ## Dataset
 - Dataset: Airline Operations Data
 - Time Period: 2013–2023
