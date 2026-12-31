@@ -49,6 +49,7 @@ These findings show patterns and associations in the dataset, not proof of cause
 ## Project Files
 - `Hospital_EDA_Project.ipynb` – Jupyter Notebook containing the analysis.
 - `KaggleV2-May-2016.csv` – Original dataset.
+## Visualizations
 
 ## Conclusion
 This project helped identify patterns related to missed hospital appointments using Python and exploratory data analysis. The findings can help understand appointment attendance behaviour and support further investigation.
