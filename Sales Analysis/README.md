@@ -3,6 +3,9 @@
 
 ## Project Overview
 This project analyzes Superstore sales data using Microsoft Excel. It uses worksheet analysis, pivot tables, charts and an interactive dashboard to summarize sales performance across product categories, regions and time.
+## Dashboard Preview
+
+![Sales Dashboard](Sales_Dashboard.png)
 
 ## Objective
 - Summarize overall sales performance using key metrics.
