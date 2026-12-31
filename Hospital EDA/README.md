@@ -51,6 +51,21 @@ These findings show patterns and associations in the dataset, not proof of cause
 - `KaggleV2-May-2016.csv` – Original dataset.
 ## Visualizations
 
+### 1. Age Distribution of Patients
+![Age Distribution](images/Age%20Distribution%20of%20Patients.png)
+
+### 2. Appointment Attendance Distribution
+![Appointment Attendance](images/Appoinment%20Attendance%20Distribution.png)
+
+### 3. Gender-Wise No-Show Percentage
+![Gender Wise No Show](images/Gender_Wise%20No%20Show%20Percentage.png)
+
+### 4. SMS Reminder vs No-Show Percentage
+![SMS Reminder](images/SMS%20reminder%20vs%20No-Show%20Percentage.png)
+
+### 5. Weekday-Wise No-Show Percentage
+![Weekday Wise No Show](images/Weekday-Wise%20No%20Show%20Percentage.png)
+
 ## Conclusion
 This project helped identify patterns related to missed hospital appointments using Python and exploratory data analysis. The findings can help understand appointment attendance behaviour and support further investigation.
 
